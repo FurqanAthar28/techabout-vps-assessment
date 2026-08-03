@@ -1,85 +1,520 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>PKHosting VPS Hosting | TechAbout Assessment</title>
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css" />
 </head>
+
+
 <body>
 
-    <header>
-        <!-- Navigation will go here later -->
-    </header>
 
-    <main>
+<header>
+    <!-- Navigation -->
+</header>
 
-        <!-- Hero Section -->
-        <section id="hero" aria-labelledby="hero-title">
-            <div class="container">
 
-                <h1 id="hero-title">PKHosting VPS Hosting</h1>
 
-                <p>
-                    Fast, secure, and scalable VPS hosting designed for developers,
-                    startups, and growing businesses.
-                </p>
+<main>
 
-                <div class="hero-actions">
-                    <a href="#pricing" class="btn btn-primary">Get Started</a>
-                    <a href="#pricing" class="btn btn-secondary">View Plans</a>
-                </div>
 
-            </div>
-        </section>
+<!-- ================= HERO ================= -->
 
-        <!-- Pricing Section -->
-        <section id="pricing" aria-labelledby="pricing-title">
-            <div class="container">
+<section id="hero" aria-labelledby="hero-title">
 
-                <h2 id="pricing-title">Choose Your VPS Plan</h2>
+    <div class="container">
 
-                <p>
-                    Select the billing period and currency to compare our VPS hosting plans.
-                </p>
+        <h1 id="hero-title">
+            PKHosting VPS Hosting
+        </h1>
 
-                <div class="pricing-controls">
 
-                    <div class="billing-toggle">
-                        <button type="button">Monthly</button>
-                        <button type="button">Annual</button>
-                    </div>
+        <p>
+            Fast, secure, and scalable VPS hosting designed for developers,
+            startups, and growing businesses.
+        </p>
 
-                    <div class="currency-selector">
-                        <label for="currency">Currency</label>
 
-                        <select id="currency">
-                            <option value="PKR">PKR</option>
-                            <option value="USD">USD</option>
-                            <option value="GBP">GBP</option>
-                        </select>
-                    </div>
+        <div class="hero-actions">
 
-                </div>
+            <a href="#pricing" class="btn btn-primary">
+                Get Started
+            </a>
 
-                <div class="pricing-grid">
 
-                    <!-- Pricing cards will go here -->
+            <a href="#pricing" class="btn btn-secondary">
+                View Plans
+            </a>
 
-                </div>
+        </div>
 
-            </div>
-        </section>
 
-    </main>
+    </div>
 
-    <footer>
-        <!-- Footer later -->
-    </footer>
+</section>
 
-    <script src="js/script.js"></script>
+
+
+
+
+<!-- ================= PRICING ================= -->
+
+<section id="pricing" aria-labelledby="pricing-title">
+
+
+<div class="container">
+
+
+<h2 id="pricing-title">
+    Choose Your VPS Plan
+</h2>
+
+
+<p>
+    Select the billing period and currency to compare our VPS hosting plans.
+</p>
+
+
+
+
+<div class="pricing-controls">
+
+
+
+<!-- Billing Toggle -->
+
+<div class="billing-toggle">
+
+
+<button
+type="button"
+id="monthly-btn"
+class="active"
+aria-pressed="true">
+
+Monthly
+
+</button>
+
+
+
+<button
+type="button"
+id="annual-btn"
+aria-pressed="false">
+
+Annual
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<!-- Currency -->
+
+<div class="currency-selector">
+
+
+<label for="currency">
+Currency
+</label>
+
+
+<select id="currency">
+
+<option value="PKR">
+PKR
+</option>
+
+
+<option value="USD">
+USD
+</option>
+
+
+<option value="GBP">
+GBP
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="pricing-grid">
+
+
+
+<!-- STARTER -->
+
+<article 
+class="pricing-card"
+data-plan="starter"
+data-monthly="2400">
+
+
+<h3>
+Starter
+</h3>
+
+
+
+<p class="price">
+
+<span class="price-value">
+Rs 2,400
+</span>
+
+
+<span class="price-period">
+/month
+</span>
+
+
+</p>
+
+
+
+<p class="annual-total"></p>
+
+
+<p class="saving-badge"></p>
+
+
+
+
+<ul class="plan-features">
+
+<li>
+1 vCPU
+</li>
+
+<li>
+2 GB RAM
+</li>
+
+<li>
+40 GB SSD Storage
+</li>
+
+<li>
+2 TB Bandwidth
+</li>
+
+<li>
+1 IPv4 Address
+</li>
+
+</ul>
+
+
+
+<a href="#" class="btn btn-primary">
+Buy Now
+</a>
+
+
+
+</article>
+
+
+
+
+
+
+
+<!-- GROWTH -->
+
+<article 
+class="pricing-card"
+data-plan="growth"
+data-monthly="4800">
+
+
+<h3>
+Growth
+</h3>
+
+
+
+<p class="badge">
+Most Popular
+</p>
+
+
+
+<p class="price">
+
+<span class="price-value">
+Rs 4,800
+</span>
+
+
+<span class="price-period">
+/month
+</span>
+
+
+</p>
+
+
+
+<p class="annual-total"></p>
+
+
+<p class="saving-badge"></p>
+
+
+
+
+<ul class="plan-features">
+
+
+<li>
+2 vCPU
+</li>
+
+
+<li>
+4 GB RAM
+</li>
+
+
+<li>
+80 GB SSD Storage
+</li>
+
+
+<li>
+4 TB Bandwidth
+</li>
+
+
+<li>
+1 IPv4 Address
+</li>
+
+
+</ul>
+
+
+
+<a href="#" class="btn btn-primary">
+Buy Now
+</a>
+
+
+
+</article>
+
+
+
+
+
+
+
+
+<!-- SCALE -->
+
+<article 
+class="pricing-card"
+data-plan="scale"
+data-monthly="9600">
+
+
+<h3>
+Scale
+</h3>
+
+
+<p class="price">
+
+<span class="price-value">
+Rs 9,600
+</span>
+
+
+<span class="price-period">
+/month
+</span>
+
+
+</p>
+
+
+
+<p class="annual-total"></p>
+
+
+<p class="saving-badge"></p>
+
+
+
+<ul class="plan-features">
+
+
+<li>
+4 vCPU
+</li>
+
+
+<li>
+8 GB RAM
+</li>
+
+
+<li>
+160 GB SSD Storage
+</li>
+
+
+<li>
+8 TB Bandwidth
+</li>
+
+
+<li>
+2 IPv4 Addresses
+</li>
+
+
+</ul>
+
+
+
+<a href="#" class="btn btn-primary">
+Buy Now
+</a>
+
+
+
+</article>
+
+
+
+
+
+
+
+
+<!-- DEDICATED -->
+
+<article 
+class="pricing-card"
+data-plan="dedicated"
+data-monthly="19500">
+
+
+<h3>
+Dedicated Core
+</h3>
+
+
+
+<p class="price">
+
+<span class="price-value">
+Rs 19,500
+</span>
+
+
+<span class="price-period">
+/month
+</span>
+
+
+</p>
+
+
+
+<p class="annual-total"></p>
+
+
+<p class="saving-badge"></p>
+
+
+
+<ul class="plan-features">
+
+
+<li>
+8 vCPU
+</li>
+
+
+<li>
+16 GB RAM
+</li>
+
+
+<li>
+320 GB SSD Storage
+</li>
+
+
+<li>
+16 TB Bandwidth
+</li>
+
+
+<li>
+4 IPv4 Addresses
+</li>
+
+
+</ul>
+
+
+
+<a href="#" class="btn btn-primary">
+Buy Now
+</a>
+
+
+
+</article>
+
+
+
+
+
+</div>
+
+
+</div>
+
+
+</section>
+
+
+
+</main>
+
+<script src="js/script.js"></script>
+
 
 </body>
+
+
 </html>
